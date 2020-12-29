@@ -9,20 +9,20 @@ While all this flexibility is great, it also makes things a bit complex when wor
 ## The solution
 This is where the GWcode Categories plugin comes in handy!
 
-It's Multi Site Manager (MSM) compatible, a site_id parameter can be used.
-It's efficient and fast, it only took 0.0022 seconds on my server to display a list of 34 categories with their number of entries next to it and a minor 0.0008 seconds to display a category's child categories.
-It keeps the order of the categories the same as in your CP, but can also be overridden using the orderby and sort parameters.
-It's free, despite the many hours spent developing and testing!
+* It's Multi Site Manager (MSM) compatible, a site_id parameter can be used.
+* It's efficient and fast, it only took 0.0022 seconds on my server to display a list of 34 categories with their number of entries next to it and a minor 0.0008 seconds to display a category's child categories.
+* It keeps the order of the categories the same as in your CP, but can also be overridden using the `orderby` and `sort` parameters.
+* It's **free**, despite the many hours spent developing and testing!
 
 ## How it works
 You basically pick a starting point first to get a list of categories and then narrow it down by choosing from a wide variety of parameters.
 Your starting point can be:
 
-One or more channels by using the channel parameter (to get the categories for those channels);
-One or more category groups by using the group_id parameter (to get the categories for those category groups);
-One or more entries by using the entry_id parameter (to get the categories the entry has been added to, or, when providing multiple entry id's, to create a list of (unique) categories for those entries);
-A category by using the cat_id or cat_url_title parameter (to get its child categories, or parent categories).
-Then if needed, you can narrow down the resulting list of categories to get what you want, by using parameters such as depth, last_only, show_empty, excl_cat_id, etc.
+* One or more channels by using the `channel` parameter (to get the categories for those channels);
+* One or more category groups by using the `group_id` parameter (to get the categories for those category groups);
+* One or more entries by using the `entry_id` parameter (to get the categories the entry has been added to, or, when providing multiple entry id's, to create a list of (unique) categories for those entries);
+* A category by using the `cat_id` or `cat_url_title` parameter (to get its child categories, or parent categories).
+Then if needed, you can narrow down the resulting list of categories to get what you want, by using parameters such as `depth`, `last_only`, `show_empty`, `excl_cat_id`, etc.
 
 ## What you can do
 Here's a quick list of what you can achieve with this plugin. You can find some of these on the examples page.
