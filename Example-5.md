@@ -1,4 +1,4 @@
-# Example 5 - Category based breadcrumbs
+# Category based breadcrumbs
 In this example, I'm creating a breadcrumb trail for an entry. The entry has been assigned to two categories: "ExpressionEngine" and its child category "GWcode Categories", which both belong to a category group named "Add-ons".
 
 I want to be able to create a trail which looks like this: Home » Add-ons » ExpressionEngine » GWcode Categories » Overview.
