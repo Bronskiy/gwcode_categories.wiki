@@ -1,4 +1,4 @@
-# Example 6 - Automatic nested numbering
+# Automatic nested numbering
 With a couple lines of CSS code, we can get a list of categories with automatic nested numbering (sub-numbering for child categories) such as this:
 
 cat1
