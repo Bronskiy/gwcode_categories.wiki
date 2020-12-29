@@ -1,4 +1,4 @@
-# Example 4 - Showing the entry count for categories
+# Showing the entry count for categories
 Version 1.1 of GWcode Categories introduced a new variable called entry_count, which you can use to show the number of entries in a category. Using this variable, it's easy to create a navigation menu with the number of entries next to each category:
 * Category 1 (20)
 * Category 2 (14)
