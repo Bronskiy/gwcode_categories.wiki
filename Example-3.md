@@ -1,4 +1,4 @@
-# Example 3 - Showing categories of any (fixed, minimum or maximum) depth
+# Showing categories of any (fixed, minimum or maximum) depth
 Selecting categories by depth has a huge advantage over selecting categories by ID as you would have to do with the standard EE tags, because it allows you to easily add or remove categories in the control panel whithout ever having to update your templates with the new category ID's to reflect the changes!
 
 In this example, we are going to get the categories with a fixed depth of 1 or 2 and categories with a minimum depth of 4. They are highlighted in blue:
