@@ -25,7 +25,7 @@ Your starting point can be:
 Then if needed, you can narrow down the resulting list of categories to get what you want, by using parameters such as `depth`, `last_only`, `show_empty`, `excl_cat_id`, etc.
 
 ## What you can do
-Here's a quick list of what you can achieve with this plugin. You can find some of these on the examples page.
+Here's a quick list of what you can achieve with this plugin. You can find some of these on the [examples](https://github.com/Bronskiy/gwcode_categories/wiki/Examples) page.
 
 * Show all categories or categories with a fixed depth, minimum depth or maximum depth for one or more channels, and entry, or one or more category groups.
 * Show the categories (or specific categories) an entry has been added to. You can use this to create a category based breadcrumb trail for example.
