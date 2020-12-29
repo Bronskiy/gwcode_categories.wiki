@@ -1,4 +1,4 @@
-# Example 2 - Showing last child categories only
+# Showing last child categories only
 The `last_only `parameter can be used to display last child categories only.
 My "example" channel has been assigned a category group with the following categories:
 
