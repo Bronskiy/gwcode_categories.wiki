@@ -1,4 +1,4 @@
-# Example 1 - Showing categories for an entry
+# Showing categories for an entry
 Showing categories for an entry is easy, you can do this with ExpressionEngine's native {categories} variable pair: https://docs.expressionengine.com/latest/channels/categories.html
 
 Or, with GWcode Categories:
